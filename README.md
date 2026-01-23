@@ -1,7 +1,7 @@
 # certifiable-verify
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/williamofai/certifiable-verify)
-[![Tests](https://img.shields.io/badge/tests-10%2F10%20suites-brightgreen)](https://github.com/williamofai/certifiable-verify)
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/SpeyTech/certifiable-verify)
+[![Tests](https://img.shields.io/badge/tests-10%2F10%20suites-brightgreen)](https://github.com/SpeyTech/certifiable-verify)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 [![MISRA Compliance](https://img.shields.io/badge/MISRA--C-2012-blue)](docs/misra-compliance.md)
 
@@ -100,7 +100,7 @@ Re-runs the entire pipeline deterministically:
 
 ═══════════════════════════════════════════════════════════════
   FULL REPLAY VERIFICATION: PASS ✓
-  
+
   Original training date: July 15, 2026
   Replay date:           January 19, 2027
   Bit-identical:         YES
@@ -132,7 +132,7 @@ Re-runs the entire pipeline deterministically:
 ## Quick Start
 
 ```bash
-git clone https://github.com/williamofai/certifiable-verify.git
+git clone https://github.com/SpeyTech/certifiable-verify.git
 cd certifiable-verify
 mkdir build && cd build
 cmake ..
@@ -194,12 +194,12 @@ ctest --output-on-failure
 
 | Project | Description |
 |---------|-------------|
-| [certifiable-data](https://github.com/williamofai/certifiable-data) | Deterministic data pipeline |
-| [certifiable-training](https://github.com/williamofai/certifiable-training) | Deterministic training engine |
-| [certifiable-quant](https://github.com/williamofai/certifiable-quant) | Deterministic quantization |
-| [certifiable-deploy](https://github.com/williamofai/certifiable-deploy) | Deterministic model packaging |
-| [certifiable-inference](https://github.com/williamofai/certifiable-inference) | Deterministic inference engine |
-| [certifiable-monitor](https://github.com/williamofai/certifiable-monitor) | Runtime drift detection |
+| [certifiable-data](https://github.com/SpeyTech/certifiable-data) | Deterministic data pipeline |
+| [certifiable-training](https://github.com/SpeyTech/certifiable-training) | Deterministic training engine |
+| [certifiable-quant](https://github.com/SpeyTech/certifiable-quant) | Deterministic quantization |
+| [certifiable-deploy](https://github.com/SpeyTech/certifiable-deploy) | Deterministic model packaging |
+| [certifiable-inference](https://github.com/SpeyTech/certifiable-inference) | Deterministic inference engine |
+| [certifiable-monitor](https://github.com/SpeyTech/certifiable-monitor) | Runtime drift detection |
 
 Together, these projects provide a complete deterministic ML pipeline:
 
